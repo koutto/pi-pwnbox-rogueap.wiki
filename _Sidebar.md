@@ -1,5 +1,5 @@
-## WiFi Hacking Theory
+### WiFi Hacking Theory
 
-## WiFi Hacking Commands
+### WiFi Hacking Commands
 
-## MitM Commands
+### MitM Commands
