@@ -47,7 +47,6 @@ Tools
 - https://github.com/sensepost/hostapd-mana
 - https://github.com/sensepost/berate_ap
 - https://github.com/sensepost/wpa_sycophant
-
 - https://www.bettercap.org/
 - https://github.com/lgandx/PCredz
 - https://github.com/DanMcInerney/net-creds
