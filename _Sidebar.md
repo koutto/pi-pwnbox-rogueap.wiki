@@ -17,10 +17,12 @@
 - [05. WiFi Denial of Service](05.-WiFi-Denial-of-Service)
 - [06. WEP Authentication Cracking](06.-WEP-Authentication-Cracking)
 - [07. WPA/WPA2 Personal (PSK) Authentication Cracking](07.-WPA-WPA2-Personal-(PSK)-Authentication-Cracking)
-- [08. Authentication Cracking: WPA/WPA2 Enterprise (MGT)](08.-Authentication-Cracking:-WPA-WPA2-Enterprise-(MGT))
+- [08. WPA/WPA2 Enterprise (MGT) Authentication Cracking](08.-WPA-WPA2-Enterprise-(MGT)-Authentication-Cracking)
 - [09. WPA/WPA2 Personal (PSK) Traffic Decryption](09.-WPA-WPA2-Personal-(PSK)-Traffic-Decryption)
 - [10. Basic AP (Manual Configuration)](10.-Basic-AP-(Manual-Configuration))
 - [11. Open Network (no passphrase) Rogue AP / Evil Twin](11.-Open-Network-(no-passphrase)-Rogue-AP-Evil-Twin)
+- [12. WPA/WPA2 Personal (PSK) Rogue AP / Evil Twin](12.-WPA-WPA2-Personal-(PSK)-Rogue-AP-Evil-Twin)
+- [13. WPA/WPA2 Enterprise (MGT) Rogue AP / Evil Twin](13.-WPA-WPA2-Enterprise-(MGT)-Rogue-AP-Evil-Twin)
 
 ### MitM Commands
 
