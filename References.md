@@ -17,6 +17,7 @@ Theory
 - https://cs.piosky.fr/wifi/rogue_mana/mana/
 - https://medium.com/@adam.toscher/wireless-penetration-tips-c0ed0a6665fe
 - https://github.com/s0lst1c3/eaphammer/wiki
+- https://sensepost.com/blog/2019/peap-relay-attacks-with-wpa_sycophant/
 - DEFCON 22 - Dominic White and Ian de Villiers - Manna from Heaven - https://www.youtube.com/watch?v=i2-jReLBSVk
 - DEFCON 25 - Gabriel Ryan - The Black Art of Wireless Post Exploitation - https://www.youtube.com/watch?v=Bp2JE-4VinY
 - DEFCON 26 - singe - Practical and Improved Wifi MitM with Mana - https://www.youtube.com/watch?v=eYsGyvGxlpI
